@@ -1,0 +1,36 @@
+section li:nth-child(odd){
+    background-color: grey;
+}
+
+section li::before{
+    content:"==> ";
+}
+
+section li:hover{
+    background-color: lightgrey;
+    cursor: pointer;
+}
+
+section li.hecha::after{
+    content: " \\/";
+}
+
+a{
+    text-decoration:none;
+}
+
+nav a:link{
+    color:darkred;
+}
+
+nav a:visited{
+    color:darkmagenta;
+}
+
+nav a:hover{
+    color:red
+}
+
+nav a:active{
+    color:orange;
+}

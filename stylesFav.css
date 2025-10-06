@@ -1,0 +1,39 @@
+a{
+    text-decoration:none;
+}
+
+nav a:link{
+    color:darkred;
+}
+
+nav a:visited{
+    color:darkmagenta;
+}
+
+nav a:hover{
+    color:red
+}
+
+nav a:active{
+    color:orange;
+}
+
+main a:link{
+    color:darkgreen;
+    background-color: yellowgreen;
+}
+
+main a:visited{
+    color:purple;
+    background-color:aqua;
+}
+
+main a:hover{
+    color:red;
+    background-color:olivedrab;
+}
+
+main a:active{
+    color:orange;
+    background-color: brown;
+}

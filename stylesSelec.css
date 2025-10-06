@@ -1,0 +1,32 @@
+div > p{
+    background-color: lightslategrey;
+    color:white;
+}
+
+h2+p{
+    color:blue;
+}
+
+h1 ~ p{
+    color:crimson;
+}
+
+a{
+    text-decoration:none;
+}
+
+nav a:link{
+    color:darkred;
+}
+
+nav a:visited{
+    color:darkmagenta;
+}
+
+nav a:hover{
+    color:red
+}
+
+nav a:active{
+    color:orange;
+}
